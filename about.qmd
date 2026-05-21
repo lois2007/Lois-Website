@@ -1,0 +1,23 @@
+---
+title: "Lois Pierre"
+image: myprofile.jpg
+about:
+  template: jolla
+  image-width: 200px
+  image-shape: round
+  
+---
+:::{#hero-heading style="text-align: left;"}
+## About Me
+Hello! My name is Lois Pierre, and I am a first year Stats and DS major at UCLA. I am from Haiti, and I am interested in pursuing a career in data science. I am excited to learn more about data science and to apply my skills to real-world problems. I enjoy watching films and binging TV shows. My favorite TV show is Breaking Bad and my favorite movie is Black Swan. 
+
+## Education
+- University of California, Los Angeles (UCLA)
+
+## Hobbies
+- Watching films and TV shows
+- Traveling
+- Cooking
+- Dancing
+- Painting
+
