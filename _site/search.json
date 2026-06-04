@@ -1,10 +1,24 @@
 [
   {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "resume",
+    "section": "",
+    "text": "You can view or download my resume below.\nDownload My Resume"
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Discussion Project",
+    "title": "My Portfolio",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+    "text": "I am a first-year Statistics and Data Science student at UCLA with interests in data analytics, artificial intelligence, healthcare technology, and problem-solving through data.\n\n\n\nThis portfolio showcases my academic projects, experiences, and technical skills. Feel free to explore my work, learn more about me, and view my resume.\nView Resume"
+  },
+  {
+    "objectID": "index.html#welcome",
+    "href": "index.html#welcome",
+    "title": "My Portfolio",
+    "section": "",
+    "text": "This portfolio showcases my academic projects, experiences, and technical skills. Feel free to explore my work, learn more about me, and view my resume.\nView Resume"
   },
   {
     "objectID": "about.html",
@@ -33,5 +47,54 @@
     "title": "Lois Pierre",
     "section": "",
     "text": "Watching films and TV shows\nTraveling\nCooking\nDancing\nPainting"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "contact",
+    "section": "",
+    "text": "ploisvictoria@gmail.com"
+  },
+  {
+    "objectID": "contact.html#email",
+    "href": "contact.html#email",
+    "title": "contact",
+    "section": "",
+    "text": "ploisvictoria@gmail.com"
+  },
+  {
+    "objectID": "contact.html#github",
+    "href": "contact.html#github",
+    "title": "contact",
+    "section": "GitHub",
+    "text": "GitHub\nhttps://github.com/lois2007"
+  },
+  {
+    "objectID": "contact.html#linkedin",
+    "href": "contact.html#linkedin",
+    "title": "contact",
+    "section": "LinkedIn",
+    "text": "LinkedIn\nLinkedin.com/in/"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "projects",
+    "section": "",
+    "text": "Course: STAT 20: Introduction to Statistical Programming with R\nDescription: Analyzed a real-world dataset using R to identify trends and relationships between variables. Cleaned data, created visualizations, and interpreted statistical results to answer research questions.\nTools Used: - R - tidyverse - Quarto\nSkills Developed: - Data cleaning - Data visualization - Statistical analysis - Data storytelling"
+  },
+  {
+    "objectID": "projects.html#stat-20-data-analysis-project",
+    "href": "projects.html#stat-20-data-analysis-project",
+    "title": "projects",
+    "section": "",
+    "text": "Course: STAT 20: Introduction to Statistical Programming with R\nDescription: Analyzed a real-world dataset using R to identify trends and relationships between variables. Cleaned data, created visualizations, and interpreted statistical results to answer research questions.\nTools Used: - R - tidyverse - Quarto\nSkills Developed: - Data cleaning - Data visualization - Statistical analysis - Data storytelling"
+  },
+  {
+    "objectID": "projects.html#website-portfolio-project",
+    "href": "projects.html#website-portfolio-project",
+    "title": "projects",
+    "section": "Website Portfolio Project",
+    "text": "Website Portfolio Project\nCourse: STAT 20\nDescription: Designed and developed a personal portfolio website using Quarto. Created multiple pages to showcase academic work, experience, projects, and professional information.\nTools Used: - Quarto - HTML - CSS - GitHub Pages\nSkills Developed: - Web development - Website design - Version control - Technical communication"
   }
 ]

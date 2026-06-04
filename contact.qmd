@@ -1,0 +1,16 @@
+---
+title: "contact"
+editor: visual
+---
+
+## Email
+
+ploisvictoria\@gmail.com
+
+## GitHub
+
+<https://github.com/lois2007>
+
+## LinkedIn
+
+Linkedin.com/in/

@@ -1,7 +1,33 @@
 ---
-title: "Discussion Project"
+title: " My Portfolio"
+image: myprofile.jpg
+image-width: 200px
+image-shape: round
+about:
+  template: jolla
 ---
 
-This is a Quarto website.
+# Hi, I'm Lois Pierre
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+
+### Statistics & Data Science Student at UCLA
+
+I am a first-year Statistics and Data Science student at UCLA with interests in data analytics, artificial intelligence, healthcare technology, and problem-solving through data.
+
+## Welcome
+
+This portfolio showcases my academic projects, experiences, and technical skills. Feel free to explore my work, learn more about me, and view my resume.
+
+
+[View Resume](resume.qmd){.btn .btn-secondary}
+
+
+
+
+# Quick Facts
+
+- UCLA Statistics & Data Science
+- Los Angeles, California
+- Learning R, Data Analysis, and Web Development
+- Interested in AI and Healthcare Analytics
+

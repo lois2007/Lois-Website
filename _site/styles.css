@@ -1,1 +1,44 @@
 /* css styles */
+/* Background */
+body {
+  background-color: white;
+  color: black;
+}
+
+/* Headings */
+h1, h2, h3 {
+  color: #2774AE; /* UCLA Blue */
+}
+
+/* Navbar */
+.navbar {
+  background-color: black;
+}
+
+/* Navbar links */
+.navbar a {
+  color: #FFD100 !important; /* UCLA Gold */
+}
+
+/* Main button */
+.btn-primary {
+  background-color: #2774AE;
+  border-color: #2774AE;
+  color: white;
+}
+
+/* Secondary button */
+.btn-secondary {
+  background-color: #FFD100;
+  border-color: #FFD100;
+  color: black;
+}
+
+/* Links */
+a {
+  color: #2774AE;
+}
+
+a:hover {
+  color: #FFD100;
+}

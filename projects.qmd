@@ -1,0 +1,26 @@
+---
+title: "projects"
+editor: visual
+---
+
+## STAT 20 Data Analysis Project
+
+**Course:** STAT 20: Introduction to Statistical Programming with R
+
+**Description:** Analyzed a real-world dataset using R to identify trends and relationships between variables. Cleaned data, created visualizations, and interpreted statistical results to answer research questions.
+
+**Tools Used:** - R - tidyverse - Quarto
+
+**Skills Developed:** - Data cleaning - Data visualization - Statistical analysis - Data storytelling
+
+------------------------------------------------------------------------
+
+## Website Portfolio Project
+
+**Course:** STAT 20
+
+**Description:** Designed and developed a personal portfolio website using Quarto. Created multiple pages to showcase academic work, experience, projects, and professional information.
+
+**Tools Used:** - Quarto - HTML - CSS - GitHub Pages
+
+**Skills Developed:** - Web development - Website design - Version control - Technical communication

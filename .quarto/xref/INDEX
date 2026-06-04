@@ -4,5 +4,14 @@
   },
   "about.qmd": {
     "about.html": "c413b1c6"
+  },
+  "contact.qmd": {
+    "contact.html": "246d9be1"
+  },
+  "projects.qmd": {
+    "projects.html": "b5a199ec"
+  },
+  "resume.qmd": {
+    "resume.html": "e1f55f36"
   }
 }

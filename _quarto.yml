@@ -9,6 +9,12 @@ website:
         text: Home
       - href: about.qmd
         text: About Me
+      - href: projects.qmd
+        text: Projects
+      - href: resume.qmd
+        text: Resume
+      - href: contact.qmd
+        text: Contact
       
 
 format:
@@ -18,6 +24,7 @@ format:
       - brand
     css: styles.css
     toc: true
+    
 
 
 
